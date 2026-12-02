@@ -3,5 +3,5 @@
        width="90" alt="views">
 
 <p align="center">            
-                        <img width="400" src="https://files.catbox.moe/uyvwzu.png">
+                        <img width="250" src="https://files.catbox.moe/uyvwzu.png">
 <p align="center">
